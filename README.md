@@ -1,6 +1,6 @@
 # 🔍 Vishleshana (विश्लेषण)
 > **Vishleshana (विश्लेषण)** — The Sanskrit word for Analysis.
-
+   
 **Graph-Aware AI Codebase Analysis**
 
 Vishleshana is a powerful static analysis tool that uses Graph Theory and NVIDIA NIM (LLMs) to help developers understand, navigate, and audit complex Python codebases instantly.
