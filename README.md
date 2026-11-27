@@ -14,7 +14,7 @@ Vishleshana is a powerful static analysis tool that uses Graph Theory and NVIDIA
 - **📊 Complexity Triage**: Automatically identify "Danger Zones" using Cyclomatic Complexity metrics.
 - **🚀 Entry Point Detection**: Find out exactly where a project starts without digging through `__init__.py` files.
 - **🤖 Semantic Q&A**: Chat with your code! Ask questions like *"Where is the auth logic?"* or *"How do I add a new API route?"*.
-
+     
 ---
 
 ## 🏗️ Architecture
